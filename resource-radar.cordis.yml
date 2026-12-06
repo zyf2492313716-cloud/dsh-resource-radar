@@ -1,0 +1,4 @@
+# resource-radar cordis patch
+- insert:
+    - id: resource-radar
+      name: '@zyf/dsh-resource-radar'
